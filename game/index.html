@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinderwing — Ashfall Survey</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #241a30; }
+  #gl, #hud { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #hud { pointer-events: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="gl" aria-label="Cinderwing Ashfall Survey: a sunset flight game over a volcanic archipelago. Steer with the mouse or A and D, throttle with W and S, thread the survey rings and land at Saffra Flat."></canvas>
+<canvas id="hud"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
